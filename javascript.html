@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control Statements</title>
+</head>
+<body>
+    
+    <p id="display_1"></p>
+    <p id="display_2"></p>
+    <p id="display_3"></p>
+    <p id="display_4"></p>
+
+</body>
+
+<script>
+
+    alert("School Event Entry Check");
+
+    var schoolId = prompt("Are you wearing your school ID? [Yes / No]")
+
+    if (schoolId.toLowerCase() == "yes") {
+        document.getElementById("display_1").innerHTML = "Welcome to the event!";
+    } else {
+        document.getElementById("display_1").innerHTML = "Please show your ID.";
+    }
+
+    alert("Jeepney Fare Discount");
+
+    var studentYN = prompt("Are you a student? [Yes / No]");
+    var seniorCitizenYN = prompt("Are you a senior citizen? [Yes / No]");
+
+    if (studentYN.toLowerCase() == "yes" || seniorCitizenYN.toLowerCase() == "yes") {
+        document.getElementById("display_2").innerHTML = "You get a discounted fare.";
+    } else {
+        document.getElementById("display_2").innerHTML = "You will pay the regular fare.";
+    }
+
+    alert("Quiz Grade Evaluator");
+
+    var quizScore = Number(prompt("Input your quiz score:", "0"))
+
+    if (quizScore >= 90) {
+        document.getElementById("display_3").innerHTML = "Excellent!";
+    } else if (quizScore >= 75) {
+        document.getElementById("display_3").innerHTML = "Good job!";
+    } else if (quizScore >= 60) {
+        document.getElementById("display_3").innerHTML = "You passed!";
+    } else if (quizScore < 60) {
+        document.getElementById("display_3").innerHTML = "You need to review!";
+    } else {
+        document.getElementById("display_3").innerHTML = "Invalid score!";
+    }
+
+    alert("Data Promo Selector");
+
+    var dataPromo = prompt("Choose your data promo [A / B / C]:");
+
+    // A → 1GB for 1 day, B → 5GB for 7 days, C → 10GB for 30 days
+
+
+    switch (dataPromo.toUpperCase()) {
+        case "A":
+            document.getElementById("display_4").innerHTML = "1 GB for 1 day!";
+            break;
+        case "B":
+            document.getElementById("display_4").innerHTML = "5GB for 7 days!";
+            break;
+        case "C":
+            document.getElementById("display_4").innerHTML = "10GB for 30 days!"
+            break;
+        default:
+            document.getElementById("display_4").innerHTML = "Invalid data promo!"
+
+    }
+
+</script>
+
+</html>
